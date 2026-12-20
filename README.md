@@ -117,9 +117,9 @@ Future work may include testing on real, non-synthetic survey data, trying boost
 3. Open the notebook in Jupyter and run all cells from top to bottom.
 
 ## 10. Dataset Reference
-
+ 
 Estimation of Obesity Levels Based on Eating Habits and Physical Condition
-
-- UCI Machine Learning Repository: https://archive.ics.uci.edu/dataset/544/estimation+of+obesity+levels+based+on+eating+habits+and+physical+condition
-- DOI: https://doi.org/10.24432/C5H31Z
+ 
+- Dataset (UCI Machine Learning Repository): https://doi.org/10.24432/C5H31Z
 - Paper: Palechor, F. M., & de la Hoz Manotas, A. (2019). Dataset for estimation of obesity levels based on eating habits and physical condition in individuals from Colombia, Peru and Mexico. *Data in Brief, 25*, 104344. https://doi.org/10.1016/j.dib.2019.104344
+
